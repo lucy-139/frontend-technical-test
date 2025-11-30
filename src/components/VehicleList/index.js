@@ -14,9 +14,31 @@ export default function VehicleList() {
     return <div data-testid="error">{ error }</div>;
   }
 
+    render() {
+        const model = {
+            backgroundImage:
+                "url('{item.url}')",
+        };
+      }
   return (
     <div data-testid="results">
-      <p>List of vehicles will be displayed here</p>
+      <div className="container_main">
+        <div className="container">
+          <div className="model" backgroundImage>
+          </div>
+          <div className="details">
+            <div className="vehicle_name">
+              <h2>{item.name}</h2>
+            </div>
+            <div className="vehicle_price">
+              <p>{item.price}</p>
+            </div>
+            <div className="vehicle_headline">
+              <p>{item.description}</p>
+            </div>
+          </div>
+        </div>
+      </div>
       <p>
         Visit
         <a href="/api/vehicles.json" target="_blank"> /api/vehicles.json</a>

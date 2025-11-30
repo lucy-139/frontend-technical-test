@@ -1,3 +1,91 @@
 .VehicleList {
   width: 100%;
 }
+p {
+	color: #7d7b7b;
+	font-size: .9rem;
+    line-height: .5rem;
+}
+.container_main {
+	width: 100%;
+	max-width: 2800px;
+	display: flex;
+	font-family: AvenirNext,Arial,Helvetica,sans-serif;
+
+	.container {
+		text-align: center;
+		width: 25%;
+
+		&:hover {
+			filter: brightness(0.8);
+			background: #ffffff38;
+		}
+		.model {
+			display: inline-flex;
+			background-image: url("car.png");
+			background-size: cover;
+			background-repeat: no-repeat;
+			height: 200px;
+			width: 100%;
+		}
+		.details {
+			.vehicle_name {
+				h2 {
+					text-transform: uppercase;
+					font-size: 1rem;
+					line-height: 2rem;
+
+					&:before, &:after {
+						border: 1px solid black;
+						width: 150px;
+						display: block;
+						margin: 0 auto;
+						content: '';
+					}
+				}
+			}
+		}
+	}
+}
+@media screen and (max-width: 850px) {
+	.container_main {
+		display: block;
+		max-width: 850px;
+		
+		.container {
+			text-align: left;
+			width: 100%;
+			display: inline-flex;
+			border-bottom: 1px solid gray;
+			
+			.model {
+				height: 280px;
+				width: 50%;
+			}
+			.detail {
+				padding-left: 3%;
+				margin: 9% 0;
+				
+				h2 {
+					&:before, &:after {
+						width: 130px;
+						margin: 0;
+					}
+				}
+			}
+		}
+	}
+}
+@media screen and (min-width: 850px) and (max-width: 1550px) {
+	.container_main {
+		display: block;
+		max-width: 1550px;
+		.container {
+			width: 49%;
+			display: inline-block;
+			.model {
+				height: 275px;
+			}
+		}
+	}
+}
