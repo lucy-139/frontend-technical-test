@@ -23,7 +23,8 @@ export default function VehicleList() {
   return (
     <div data-testid="results">
       <div className="container_main">
-        <div className="container">
+        {items.map(item => (
+        <div className="container" key={item.id}>
           <div className="model" backgroundImage>
           </div>
           <div className="details">
@@ -38,6 +39,7 @@ export default function VehicleList() {
             </div>
           </div>
         </div>
+        ))}
       </div>
       <p>
         Visit
